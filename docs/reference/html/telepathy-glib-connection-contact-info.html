@@ -1,0 +1,1090 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Connection ContactInfo interface: telepathy-glib API Reference Manual</title>
+<meta name="generator" content="DocBook XSL Stylesheets V1.79.1">
+<link rel="home" href="index.html" title="telepathy-glib API Reference Manual">
+<link rel="up" href="ch-client.html" title="Client-side proxies">
+<link rel="prev" href="telepathy-glib-connection-contacts.html" title="Connection Contacts interface">
+<link rel="next" href="telepathy-glib-connection-contact-list.html" title="Connection ContactList, ContactGroups and ContactBlocking interfaces">
+<meta name="generator" content="GTK-Doc V1.32 (XML mode)">
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body bgcolor="white" text="black" link="#0000FF" vlink="#840084" alink="#0000FF">
+<table class="navigation" id="top" width="100%" summary="Navigation header" cellpadding="2" cellspacing="5"><tr valign="middle">
+<td width="100%" align="left" class="shortcuts">
+<a href="#" class="shortcut">Top</a><span id="nav_description">  <span class="dim">|</span> 
+                  <a href="#telepathy-glib-connection-contact-info.description" class="shortcut">Description</a></span>
+</td>
+<td><a accesskey="h" href="index.html"><img src="home.png" width="16" height="16" border="0" alt="Home"></a></td>
+<td><a accesskey="u" href="ch-client.html"><img src="up.png" width="16" height="16" border="0" alt="Up"></a></td>
+<td><a accesskey="p" href="telepathy-glib-connection-contacts.html"><img src="left.png" width="16" height="16" border="0" alt="Prev"></a></td>
+<td><a accesskey="n" href="telepathy-glib-connection-contact-list.html"><img src="right.png" width="16" height="16" border="0" alt="Next"></a></td>
+</tr></table>
+<div class="refentry">
+<a name="telepathy-glib-connection-contact-info"></a><div class="titlepage"></div>
+<div class="refnamediv"><table width="100%"><tr>
+<td valign="top">
+<h2><span class="refentrytitle"><a name="telepathy-glib-connection-contact-info.top_of_page"></a>Connection ContactInfo interface</span></h2>
+<p>Connection ContactInfo interface — client-side wrappers for the ContactInfo interface</p>
+</td>
+<td class="gallery_image" valign="top" align="right"></td>
+</tr></table></div>
+<div class="refsect1">
+<a name="telepathy-glib-connection-contact-info.functions"></a><h2>Functions</h2>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="functions_proto_type">
+<col class="functions_proto_name">
+</colgroup>
+<tbody>
+<tr>
+<td class="function_type">
+<a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-call-get-contact-info" title="tp_cli_connection_interface_contact_info_call_get_contact_info ()">tp_cli_connection_interface_contact_info_call_get_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-call-refresh-contact-info" title="tp_cli_connection_interface_contact_info_call_refresh_contact_info ()">tp_cli_connection_interface_contact_info_call_refresh_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-call-request-contact-info" title="tp_cli_connection_interface_contact_info_call_request_contact_info ()">tp_cli_connection_interface_contact_info_call_request_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-call-set-contact-info" title="tp_cli_connection_interface_contact_info_call_set_contact_info ()">tp_cli_connection_interface_contact_info_call_set_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">void</span>
+</td>
+<td class="function_name">
+<span class="c_punctuation">(</span><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-get-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_get_contact_info ()">*tp_cli_connection_interface_contact_info_callback_for_get_contact_info</a><span class="c_punctuation">)</span> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">void</span>
+</td>
+<td class="function_name">
+<span class="c_punctuation">(</span><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-refresh-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info ()">*tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info</a><span class="c_punctuation">)</span> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">void</span>
+</td>
+<td class="function_name">
+<span class="c_punctuation">(</span><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-request-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_request_contact_info ()">*tp_cli_connection_interface_contact_info_callback_for_request_contact_info</a><span class="c_punctuation">)</span> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">void</span>
+</td>
+<td class="function_name">
+<span class="c_punctuation">(</span><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-set-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_set_contact_info ()">*tp_cli_connection_interface_contact_info_callback_for_set_contact_info</a><span class="c_punctuation">)</span> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<a class="link" href="telepathy-glib-proxy.html#TpProxySignalConnection" title="TpProxySignalConnection"><span class="returnvalue">TpProxySignalConnection</span></a> *
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-connect-to-contact-info-changed" title="tp_cli_connection_interface_contact_info_connect_to_contact_info_changed ()">tp_cli_connection_interface_contact_info_connect_to_contact_info_changed</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">gboolean</span>
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-run-get-contact-info" title="tp_cli_connection_interface_contact_info_run_get_contact_info ()">tp_cli_connection_interface_contact_info_run_get_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">gboolean</span>
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-run-refresh-contact-info" title="tp_cli_connection_interface_contact_info_run_refresh_contact_info ()">tp_cli_connection_interface_contact_info_run_refresh_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">gboolean</span>
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-run-request-contact-info" title="tp_cli_connection_interface_contact_info_run_request_contact_info ()">tp_cli_connection_interface_contact_info_run_request_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">gboolean</span>
+</td>
+<td class="function_name">
+<a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-run-set-contact-info" title="tp_cli_connection_interface_contact_info_run_set_contact_info ()">tp_cli_connection_interface_contact_info_run_set_contact_info</a> <span class="c_punctuation">()</span>
+</td>
+</tr>
+<tr>
+<td class="function_type">
+<span class="returnvalue">void</span>
+</td>
+<td class="function_name">
+<span class="c_punctuation">(</span><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-signal-callback-contact-info-changed" title="tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed ()">*tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed</a><span class="c_punctuation">)</span> <span class="c_punctuation">()</span>
+</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect1">
+<a name="telepathy-glib-connection-contact-info.includes"></a><h2>Includes</h2>
+<pre class="synopsis">#include &lt;telepathy-glib/telepathy-glib-dbus.h&gt;
+</pre>
+</div>
+<div class="refsect1">
+<a name="telepathy-glib-connection-contact-info.description"></a><h2>Description</h2>
+<p>An interface for requesting information about a contact on a given
+connection. The information is represented as a list of fields forming a
+structured representation of a vCard (as defined by RFC 2426), using field
+names and semantics defined therein.</p>
+<p>This section documents the auto-generated C wrappers for the
+ContactInfo interface, used with <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> objects.</p>
+</div>
+<div class="refsect1">
+<a name="telepathy-glib-connection-contact-info.functions_details"></a><h2>Functions</h2>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-call-get-contact-info"></a><h3>tp_cli_connection_interface_contact_info_call_get_contact_info ()</h3>
+<pre class="programlisting"><a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+tp_cli_connection_interface_contact_info_call_get_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GArray</span> *in_Contacts</code></em>,
+                                <em class="parameter"><code><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-get-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_get_contact_info ()"><span class="type">tp_cli_connection_interface_contact_info_callback_for_get_contact_info</span></a> callback</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GDestroyNotify</span> destroy</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Start a GetContactInfo method call.</p>
+<p>Request information on several contacts at once.  This SHOULD only         return cached information, omitting handles for which no information is         cached from the returned map.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-get-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>the timeout in milliseconds, or -1 to use the
+default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contacts</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: An array of handles representing contacts.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>callback</p></td>
+<td class="parameter_description"><p>called when the method call succeeds or fails;
+may be <code class="literal">NULL</code> to make a "fire and forget" call with no
+reply tracking</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data passed to the callback;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>destroy</p></td>
+<td class="parameter_description"><p>called with the user_data as argument, after the
+call has succeeded, failed or been cancelled;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, a <span class="type">GObject</span> which will be
+weakly referenced; if it is destroyed, this call
+will automatically be cancelled. Must be <code class="literal">NULL</code> if
+<em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-get-contact-info.returns"></a><h4>Returns</h4>
+<p> a <a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="type">TpProxyPendingCall</span></a> representing the call in
+progress. It is borrowed from the object, and will become
+invalid when the callback is called, the call is
+cancelled or the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a> becomes invalid.</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-call-refresh-contact-info"></a><h3>tp_cli_connection_interface_contact_info_call_refresh_contact_info ()</h3>
+<pre class="programlisting"><a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+tp_cli_connection_interface_contact_info_call_refresh_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GArray</span> *in_Contacts</code></em>,
+                                <em class="parameter"><code><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-refresh-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info ()"><span class="type">tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info</span></a> callback</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GDestroyNotify</span> destroy</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Start a RefreshContactInfo method call.</p>
+<p>Retrieve information for the given contact, requesting it from the         network if an up-to-date version is not cached locally. This method         SHOULD return immediately, emitting         &lt;tp:member-ref&gt;ContactInfoChanged&lt;/tp:member-ref&gt; when the contacts'         updated contact information is returned.          &lt;tp:rationale&gt;           This method allows a client with cached contact information to           update its cache after a number of days.         &lt;/tp:rationale&gt;</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-refresh-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>the timeout in milliseconds, or -1 to use the
+default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contacts</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: Integer handles for contacts.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>callback</p></td>
+<td class="parameter_description"><p>called when the method call succeeds or fails;
+may be <code class="literal">NULL</code> to make a "fire and forget" call with no
+reply tracking</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data passed to the callback;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>destroy</p></td>
+<td class="parameter_description"><p>called with the user_data as argument, after the
+call has succeeded, failed or been cancelled;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, a <span class="type">GObject</span> which will be
+weakly referenced; if it is destroyed, this call
+will automatically be cancelled. Must be <code class="literal">NULL</code> if
+<em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-refresh-contact-info.returns"></a><h4>Returns</h4>
+<p> a <a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="type">TpProxyPendingCall</span></a> representing the call in
+progress. It is borrowed from the object, and will become
+invalid when the callback is called, the call is
+cancelled or the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a> becomes invalid.</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-call-request-contact-info"></a><h3>tp_cli_connection_interface_contact_info_call_request_contact_info ()</h3>
+<pre class="programlisting"><a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+tp_cli_connection_interface_contact_info_call_request_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code><span class="type">guint</span> in_Contact</code></em>,
+                                <em class="parameter"><code><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-request-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_request_contact_info ()"><span class="type">tp_cli_connection_interface_contact_info_callback_for_request_contact_info</span></a> callback</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GDestroyNotify</span> destroy</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Start a RequestContactInfo method call.</p>
+<p>Retrieve information for a contact, requesting it from the network if         it is not cached locally.          &lt;tp:rationale&gt;           This method is appropriate for an explicit user request to show           a contact's information; it allows a UI to wait for the contact           info to be returned.         &lt;/tp:rationale&gt;</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-request-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>the timeout in milliseconds, or -1 to use the
+default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contact</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: An integer handle for a contact. (<span class="type">TpContactHandle</span>)</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>callback</p></td>
+<td class="parameter_description"><p>called when the method call succeeds or fails;
+may be <code class="literal">NULL</code> to make a "fire and forget" call with no
+reply tracking</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data passed to the callback;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>destroy</p></td>
+<td class="parameter_description"><p>called with the user_data as argument, after the
+call has succeeded, failed or been cancelled;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, a <span class="type">GObject</span> which will be
+weakly referenced; if it is destroyed, this call
+will automatically be cancelled. Must be <code class="literal">NULL</code> if
+<em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-request-contact-info.returns"></a><h4>Returns</h4>
+<p> a <a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="type">TpProxyPendingCall</span></a> representing the call in
+progress. It is borrowed from the object, and will become
+invalid when the callback is called, the call is
+cancelled or the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a> becomes invalid.</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-call-set-contact-info"></a><h3>tp_cli_connection_interface_contact_info_call_set_contact_info ()</h3>
+<pre class="programlisting"><a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="returnvalue">TpProxyPendingCall</span></a> *
+tp_cli_connection_interface_contact_info_call_set_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GPtrArray</span> *in_ContactInfo</code></em>,
+                                <em class="parameter"><code><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-callback-for-set-contact-info" title="tp_cli_connection_interface_contact_info_callback_for_set_contact_info ()"><span class="type">tp_cli_connection_interface_contact_info_callback_for_set_contact_info</span></a> callback</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GDestroyNotify</span> destroy</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Start a SetContactInfo method call.</p>
+<p>Set new contact information for this connection, replacing existing         information.  This method is only suppported if         &lt;tp:member-ref&gt;ContactInfoFlags&lt;/tp:member-ref&gt; contains         &lt;code&gt;Can_Set&lt;/code&gt;, and may only be passed fields conforming to         &lt;tp:member-ref&gt;SupportedFields&lt;/tp:member-ref&gt;.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-set-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>the timeout in milliseconds, or -1 to use the
+default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_ContactInfo</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: The new information to be set.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>callback</p></td>
+<td class="parameter_description"><p>called when the method call succeeds or fails;
+may be <code class="literal">NULL</code> to make a "fire and forget" call with no
+reply tracking</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data passed to the callback;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>destroy</p></td>
+<td class="parameter_description"><p>called with the user_data as argument, after the
+call has succeeded, failed or been cancelled;
+must be <code class="literal">NULL</code> if <em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, a <span class="type">GObject</span> which will be
+weakly referenced; if it is destroyed, this call
+will automatically be cancelled. Must be <code class="literal">NULL</code> if
+<em class="parameter"><code>callback</code></em>
+is <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-call-set-contact-info.returns"></a><h4>Returns</h4>
+<p> a <a class="link" href="telepathy-glib-proxy.html#TpProxyPendingCall" title="TpProxyPendingCall"><span class="type">TpProxyPendingCall</span></a> representing the call in
+progress. It is borrowed from the object, and will become
+invalid when the callback is called, the call is
+cancelled or the <a class="link" href="telepathy-glib-proxy.html#TpProxy"><span class="type">TpProxy</span></a> becomes invalid.</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-callback-for-get-contact-info"></a><h3>tp_cli_connection_interface_contact_info_callback_for_get_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">void</span>
+<span class="c_punctuation">(</span>*tp_cli_connection_interface_contact_info_callback_for_get_contact_info<span class="c_punctuation">)</span>
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">GHashTable</span> *out_ContactInfo</code></em>,
+                                <em class="parameter"><code>const <span class="type">GError</span> *error</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Signature of the callback called when a GetContactInfo method call
+succeeds or fails.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-callback-for-get-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the proxy on which the call was made</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>out_ContactInfo</p></td>
+<td class="parameter_description"><p>Used to return an 'out' argument if <em class="parameter"><code>error</code></em>
+is <code class="literal">NULL</code>: A dictionary mapping contact handles to information, whose keys are           the subset of the requested list of handles for which information was           cached.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p><code class="literal">NULL</code> on success, or an error on failure</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>user-supplied object</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-callback-for-refresh-contact-info"></a><h3>tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">void</span>
+<span class="c_punctuation">(</span>*tp_cli_connection_interface_contact_info_callback_for_refresh_contact_info<span class="c_punctuation">)</span>
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code>const <span class="type">GError</span> *error</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Signature of the callback called when a RefreshContactInfo method call
+succeeds or fails.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-callback-for-refresh-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the proxy on which the call was made</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p><code class="literal">NULL</code> on success, or an error on failure</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>user-supplied object</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-callback-for-request-contact-info"></a><h3>tp_cli_connection_interface_contact_info_callback_for_request_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">void</span>
+<span class="c_punctuation">(</span>*tp_cli_connection_interface_contact_info_callback_for_request_contact_info<span class="c_punctuation">)</span>
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code>const <span class="type">GPtrArray</span> *out_Contact_Info</code></em>,
+                                <em class="parameter"><code>const <span class="type">GError</span> *error</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Signature of the callback called when a RequestContactInfo method call
+succeeds or fails.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-callback-for-request-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the proxy on which the call was made</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>out_Contact_Info</p></td>
+<td class="parameter_description"><p>Used to return an 'out' argument if <em class="parameter"><code>error</code></em>
+is <code class="literal">NULL</code>: Information about that contact.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p><code class="literal">NULL</code> on success, or an error on failure</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>user-supplied object</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-callback-for-set-contact-info"></a><h3>tp_cli_connection_interface_contact_info_callback_for_set_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">void</span>
+<span class="c_punctuation">(</span>*tp_cli_connection_interface_contact_info_callback_for_set_contact_info<span class="c_punctuation">)</span>
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code>const <span class="type">GError</span> *error</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Signature of the callback called when a SetContactInfo method call
+succeeds or fails.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-callback-for-set-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>the proxy on which the call was made</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p><code class="literal">NULL</code> on success, or an error on failure</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>user-supplied data</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>user-supplied object</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-connect-to-contact-info-changed"></a><h3>tp_cli_connection_interface_contact_info_connect_to_contact_info_changed ()</h3>
+<pre class="programlisting"><a class="link" href="telepathy-glib-proxy.html#TpProxySignalConnection" title="TpProxySignalConnection"><span class="returnvalue">TpProxySignalConnection</span></a> *
+tp_cli_connection_interface_contact_info_connect_to_contact_info_changed
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-signal-callback-contact-info-changed" title="tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed ()"><span class="type">tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed</span></a> callback</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GDestroyNotify</span> destroy</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>,
+                                <em class="parameter"><code><span class="type">GError</span> **error</code></em>);</pre>
+<p>Connect a handler to the signal ContactInfoChanged.</p>
+<p>Emitted when a contact's information has changed or been received for         the first time on this connection.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-connect-to-contact-info-changed.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>A <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> or subclass</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>callback</p></td>
+<td class="parameter_description"><p>Callback to be called when the signal is
+received</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>User-supplied data for the callback</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>destroy</p></td>
+<td class="parameter_description"><p>Destructor for the user-supplied data, which
+will be called when this signal is disconnected, or
+before this function returns <code class="literal">NULL</code></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>A <span class="type">GObject</span> which will be weakly referenced;
+if it is destroyed, this callback will automatically be
+disconnected</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, used to raise an error if <code class="literal">NULL</code> is
+returned</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-connect-to-contact-info-changed.returns"></a><h4>Returns</h4>
+<p> a <a class="link" href="telepathy-glib-proxy.html#TpProxySignalConnection" title="TpProxySignalConnection"><span class="type">TpProxySignalConnection</span></a> containing all of the
+above, which can be used to disconnect the signal; or
+<code class="literal">NULL</code> if the proxy does not have the desired interface
+or has become invalid.</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-run-get-contact-info"></a><h3>tp_cli_connection_interface_contact_info_run_get_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">gboolean</span>
+tp_cli_connection_interface_contact_info_run_get_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GArray</span> *in_Contacts</code></em>,
+                                <em class="parameter"><code><span class="type">GHashTable</span> **out_ContactInfo</code></em>,
+                                <em class="parameter"><code><span class="type">GError</span> **error</code></em>,
+                                <em class="parameter"><code><span class="type">GMainLoop</span> **loop</code></em>);</pre>
+<div class="warning"><p><code class="literal">tp_cli_connection_interface_contact_info_run_get_contact_info</code> is deprecated and should not be used in newly-written code.</p></div>
+<p>Call the method GetContactInfo and run the main loop
+until it returns. Before calling this method, you must
+add a reference to any borrowed objects you need to keep,
+and generally ensure that everything is in a consistent
+state.</p>
+<p>Request information on several contacts at once.  This SHOULD only         return cached information, omitting handles for which no information is         cached from the returned map.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-get-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>A <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> or subclass</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>Timeout in milliseconds, or -1 for default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contacts</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: An array of handles representing contacts.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>out_ContactInfo</p></td>
+<td class="parameter_description"><p>Used to return an 'out' argument if <code class="literal">TRUE</code> is returned: A dictionary mapping contact handles to information, whose keys are           the subset of the requested list of handles for which information was           cached.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, used to return errors if <code class="literal">FALSE</code>
+is returned</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>loop</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, set before re-entering
+the main loop, to point to a <span class="type">GMainLoop</span>
+which can be used to cancel this call with
+<code class="function">g_main_loop_quit()</code>, causing a return of
+<code class="literal">FALSE</code> with <em class="parameter"><code>error</code></em>
+set to <a class="link" href="telepathy-glib-proxy.html#TP-DBUS-ERROR-CANCELLED:CAPS"><code class="literal">TP_DBUS_ERROR_CANCELLED</code></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-get-contact-info.returns"></a><h4>Returns</h4>
+<p> TRUE on success, FALSE and sets <em class="parameter"><code>error</code></em>
+on error</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-run-refresh-contact-info"></a><h3>tp_cli_connection_interface_contact_info_run_refresh_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">gboolean</span>
+tp_cli_connection_interface_contact_info_run_refresh_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GArray</span> *in_Contacts</code></em>,
+                                <em class="parameter"><code><span class="type">GError</span> **error</code></em>,
+                                <em class="parameter"><code><span class="type">GMainLoop</span> **loop</code></em>);</pre>
+<div class="warning"><p><code class="literal">tp_cli_connection_interface_contact_info_run_refresh_contact_info</code> is deprecated and should not be used in newly-written code.</p></div>
+<p>Call the method RefreshContactInfo and run the main loop
+until it returns. Before calling this method, you must
+add a reference to any borrowed objects you need to keep,
+and generally ensure that everything is in a consistent
+state.</p>
+<p>Retrieve information for the given contact, requesting it from the         network if an up-to-date version is not cached locally. This method         SHOULD return immediately, emitting         &lt;tp:member-ref&gt;ContactInfoChanged&lt;/tp:member-ref&gt; when the contacts'         updated contact information is returned.          &lt;tp:rationale&gt;           This method allows a client with cached contact information to           update its cache after a number of days.         &lt;/tp:rationale&gt;</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-refresh-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>A <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> or subclass</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>Timeout in milliseconds, or -1 for default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contacts</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: Integer handles for contacts.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, used to return errors if <code class="literal">FALSE</code>
+is returned</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>loop</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, set before re-entering
+the main loop, to point to a <span class="type">GMainLoop</span>
+which can be used to cancel this call with
+<code class="function">g_main_loop_quit()</code>, causing a return of
+<code class="literal">FALSE</code> with <em class="parameter"><code>error</code></em>
+set to <a class="link" href="telepathy-glib-proxy.html#TP-DBUS-ERROR-CANCELLED:CAPS"><code class="literal">TP_DBUS_ERROR_CANCELLED</code></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-refresh-contact-info.returns"></a><h4>Returns</h4>
+<p> TRUE on success, FALSE and sets <em class="parameter"><code>error</code></em>
+on error</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-run-request-contact-info"></a><h3>tp_cli_connection_interface_contact_info_run_request_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">gboolean</span>
+tp_cli_connection_interface_contact_info_run_request_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code><span class="type">guint</span> in_Contact</code></em>,
+                                <em class="parameter"><code><span class="type">GPtrArray</span> **out_Contact_Info</code></em>,
+                                <em class="parameter"><code><span class="type">GError</span> **error</code></em>,
+                                <em class="parameter"><code><span class="type">GMainLoop</span> **loop</code></em>);</pre>
+<div class="warning"><p><code class="literal">tp_cli_connection_interface_contact_info_run_request_contact_info</code> is deprecated and should not be used in newly-written code.</p></div>
+<p>Call the method RequestContactInfo and run the main loop
+until it returns. Before calling this method, you must
+add a reference to any borrowed objects you need to keep,
+and generally ensure that everything is in a consistent
+state.</p>
+<p>Retrieve information for a contact, requesting it from the network if         it is not cached locally.          &lt;tp:rationale&gt;           This method is appropriate for an explicit user request to show           a contact's information; it allows a UI to wait for the contact           info to be returned.         &lt;/tp:rationale&gt;</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-request-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>A <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> or subclass</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>Timeout in milliseconds, or -1 for default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_Contact</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: An integer handle for a contact. (<span class="type">TpContactHandle</span>)</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>out_Contact_Info</p></td>
+<td class="parameter_description"><p>Used to return an 'out' argument if <code class="literal">TRUE</code> is returned: Information about that contact.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, used to return errors if <code class="literal">FALSE</code>
+is returned</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>loop</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, set before re-entering
+the main loop, to point to a <span class="type">GMainLoop</span>
+which can be used to cancel this call with
+<code class="function">g_main_loop_quit()</code>, causing a return of
+<code class="literal">FALSE</code> with <em class="parameter"><code>error</code></em>
+set to <a class="link" href="telepathy-glib-proxy.html#TP-DBUS-ERROR-CANCELLED:CAPS"><code class="literal">TP_DBUS_ERROR_CANCELLED</code></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-request-contact-info.returns"></a><h4>Returns</h4>
+<p> TRUE on success, FALSE and sets <em class="parameter"><code>error</code></em>
+on error</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-run-set-contact-info"></a><h3>tp_cli_connection_interface_contact_info_run_set_contact_info ()</h3>
+<pre class="programlisting"><span class="returnvalue">gboolean</span>
+tp_cli_connection_interface_contact_info_run_set_contact_info
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">gint</span> timeout_ms</code></em>,
+                                <em class="parameter"><code>const <span class="type">GPtrArray</span> *in_ContactInfo</code></em>,
+                                <em class="parameter"><code><span class="type">GError</span> **error</code></em>,
+                                <em class="parameter"><code><span class="type">GMainLoop</span> **loop</code></em>);</pre>
+<div class="warning"><p><code class="literal">tp_cli_connection_interface_contact_info_run_set_contact_info</code> is deprecated and should not be used in newly-written code.</p></div>
+<p>Call the method SetContactInfo and run the main loop
+until it returns. Before calling this method, you must
+add a reference to any borrowed objects you need to keep,
+and generally ensure that everything is in a consistent
+state.</p>
+<p>Set new contact information for this connection, replacing existing         information.  This method is only suppported if         &lt;tp:member-ref&gt;ContactInfoFlags&lt;/tp:member-ref&gt; contains         &lt;code&gt;Can_Set&lt;/code&gt;, and may only be passed fields conforming to         &lt;tp:member-ref&gt;SupportedFields&lt;/tp:member-ref&gt;.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-set-contact-info.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>A <a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> or subclass</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>timeout_ms</p></td>
+<td class="parameter_description"><p>Timeout in milliseconds, or -1 for default</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>in_ContactInfo</p></td>
+<td class="parameter_description"><p>Used to pass an 'in' argument: The new information to be set.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>error</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, used to return errors if <code class="literal">FALSE</code>
+is returned</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>loop</p></td>
+<td class="parameter_description"><p>If not <code class="literal">NULL</code>, set before re-entering
+the main loop, to point to a <span class="type">GMainLoop</span>
+which can be used to cancel this call with
+<code class="function">g_main_loop_quit()</code>, causing a return of
+<code class="literal">FALSE</code> with <em class="parameter"><code>error</code></em>
+set to <a class="link" href="telepathy-glib-proxy.html#TP-DBUS-ERROR-CANCELLED:CAPS"><code class="literal">TP_DBUS_ERROR_CANCELLED</code></a></p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-run-set-contact-info.returns"></a><h4>Returns</h4>
+<p> TRUE on success, FALSE and sets <em class="parameter"><code>error</code></em>
+on error</p>
+</div>
+</div>
+<hr>
+<div class="refsect2">
+<a name="tp-cli-connection-interface-contact-info-signal-callback-contact-info-changed"></a><h3>tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed ()</h3>
+<pre class="programlisting"><span class="returnvalue">void</span>
+<span class="c_punctuation">(</span>*tp_cli_connection_interface_contact_info_signal_callback_contact_info_changed<span class="c_punctuation">)</span>
+                               (<em class="parameter"><code><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a> *proxy</code></em>,
+                                <em class="parameter"><code><span class="type">guint</span> arg_Contact</code></em>,
+                                <em class="parameter"><code>const <span class="type">GPtrArray</span> *arg_ContactInfo</code></em>,
+                                <em class="parameter"><code><span class="type">gpointer</span> user_data</code></em>,
+                                <em class="parameter"><code><span class="type">GObject</span> *weak_object</code></em>);</pre>
+<p>Represents the signature of a callback for the signal ContactInfoChanged.</p>
+<div class="refsect3">
+<a name="tp-cli-connection-interface-contact-info-signal-callback-contact-info-changed.parameters"></a><h4>Parameters</h4>
+<div class="informaltable"><table class="informaltable" width="100%" border="0">
+<colgroup>
+<col width="150px" class="parameters_name">
+<col class="parameters_description">
+<col width="200px" class="parameters_annotations">
+</colgroup>
+<tbody>
+<tr>
+<td class="parameter_name"><p>proxy</p></td>
+<td class="parameter_description"><p>The proxy on which <a class="link" href="telepathy-glib-connection-contact-info.html#tp-cli-connection-interface-contact-info-connect-to-contact-info-changed" title="tp_cli_connection_interface_contact_info_connect_to_contact_info_changed ()"><code class="function">tp_cli_connection_interface_contact_info_connect_to_contact_info_changed()</code></a>
+was called</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>arg_Contact</p></td>
+<td class="parameter_description"><p>An integer handle for the contact whose info has changed. (<span class="type">TpContactHandle</span>)</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>arg_ContactInfo</p></td>
+<td class="parameter_description"><p>&lt;tp:docstring xmlns="http://www.w3.org/1999/xhtml"&gt;           An array of fields representing information about this contact.</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>user_data</p></td>
+<td class="parameter_description"><p>User-supplied data</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+<tr>
+<td class="parameter_name"><p>weak_object</p></td>
+<td class="parameter_description"><p>User-supplied weakly referenced object</p></td>
+<td class="parameter_annotations"> </td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+<div class="refsect1">
+<a name="telepathy-glib-connection-contact-info.see-also"></a><h2>See Also</h2>
+<p><a class="link" href="telepathy-glib-connection.html#TpConnection"><span class="type">TpConnection</span></a></p>
+</div>
+</div>
+<div class="footer">
+<hr>Generated by GTK-Doc V1.32</div>
+</body>
+</html>
